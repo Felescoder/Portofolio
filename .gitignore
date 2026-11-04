@@ -5,6 +5,8 @@
 **/.env
 **/.env.*
 !**/.env.example
+opencode.json
+portofolio_db.sql
 
 # Dependencies
 **/node_modules/
