@@ -37,3 +37,7 @@ Thumbs.db
 # Local machine files
 *.local
 *.lnk
+
+# Konfigurasi lokal OpenCode & kredensial API
+opencode.json
+.env
